@@ -2,7 +2,7 @@
 
 A transparent, deterministic daily supply-risk screening tool for component suppliers. Three stock-flow models cover domestic production, cross-border distribution and imported supply. Compare demand revisions, simulate delayed receipts and screen a portfolio without pooling inventories across items.
 
-**Public-distribution package prepared December 2026. Publication and licensing require rights-holder approval.** This is a decision-support prototype, not a production-certified system or evidence of historical deployment, external adoption or realized savings.
+**Pilot release prepared in December 2026. Licensed under the MIT License within the rights held by the licensor.** This is a decision-support prototype, not a production-certified system or evidence of historical deployment, external adoption or realized savings.
 
 ## Start in five minutes
 
@@ -35,4 +35,8 @@ Open `index.html` for four guided scenarios, risk summaries, charts and local fe
 
 ## Rights and provenance
 
-The software implementation was developed in December 2026 with AI assistance. Earlier operational methods and their authorship are separate matters requiring contemporaneous evidence. No open-source license or permission to redistribute is granted by this package; obtain rights-holder authorization and choose a license before public posting. See `RIGHTS.md`.
+This independent project draws on professional experience in automotive OE supply chain risk management. The software implementation was developed in December 2026 with AI assistance.
+
+The project is licensed under the MIT License within the rights held by the licensor. No rights to third-party or employer-owned materials are granted.
+
+See [LICENSE](LICENSE) and [RIGHTS.md](RIGHTS.md) for details.
