@@ -24,8 +24,7 @@ The public workbook format is described in [the user guide](docs/USER_GUIDE.md).
 
 ## Tests
 
-Run `python -m unittest discover -s tests -v` and, with Node.js 20+, `node test_daily.js`, `node test_portfolio.js`, `node test_advanced.js`. The included GitHub Actions workflow runs these tests when pushed to an authorized repository. Also run `node test_pilot.js`. See [test report](docs/TEST_REPORT.md) for actual results and remaining limitations. The optional isolated browser smoke test (`python tests/browser_smoke.py`) passed in Chromium; the v1.0 live local-server browser workflow was subsequently exercised by the project user on Windows on December 7, 2026. v1.1 Windows retest remains pending.
-
+Run `python -m unittest discover -s tests -v` and, with Node.js 20+, `node test_daily.js`, `node test_portfolio.js`, `node test_advanced.js`. The included GitHub Actions workflow runs these tests when pushed to an authorized repository. Also run `node test_pilot.js`. See [test report](docs/TEST_REPORT.md) for actual results and remaining limitations. The optional isolated browser smoke test (`python tests/browser_smoke.py`) passed in Chromium; the v1.0 live local-server browser workflow was subsequently exercised by the project user on Windows on December 7, 2026. On December 7, 2026, the v1.1 Windows browser pilot passed all six planned user acceptance checks, including four predefined risk scenarios, inventory chart rendering, and feedback file export. The GitHub Actions regression testing workflow also completed successfully (run #1, commit 24a37db). These results demonstrate functional verification within the tested scope, not independent expert validation or production certification.
 ## Installation-free pilot
 
 Open `index.html` for four guided scenarios, risk summaries, charts and local feedback export. For future authorized static hosting see [Pages setup](docs/PAGES_SETUP.md).
