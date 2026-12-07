@@ -1,0 +1,29 @@
+# Python cache and environment
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local and confidential data
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+!examples/synthetic_supply.xlsx
+private/
+internal/
+data/
+output/
+exports/
+
+# Local feedback
+pilot_feedback*.txt
+
+# Credentials and logs
+.env
+.env.*
+*.log
