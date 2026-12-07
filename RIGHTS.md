@@ -1,0 +1,3 @@
+# Rights and publication gate
+
+This distribution is prepared for rights-holder review. It does not grant a license, and no author or copyright owner is asserted here. Prior operational methods, employer materials, and newly generated code may involve different rights. Confirm ownership, employer authorization, confidentiality and license selection before uploading to a public repository. Do not upload internal versions, source workbooks, private reconciliation reports, or company-derived adapters. Do not claim external adoption, historical software deployment, sole authorship, or savings without evidence. The implementation was developed with AI assistance in December 2026.

@@ -1,0 +1,5 @@
+# Browser demo publication (after authorization)
+
+Open `index.html` locally to preview the installation-free pilot. It uses the existing JavaScript engines and synthetic data only; no server or Python is required for this page.
+
+Do not upload any files to a hosted repository, even a private one, until external-storage and disclosure rights are confirmed. After approval, commit the reviewed package contents at the repository root (not the enclosing ZIP). Select an approved license. Enable GitHub Pages from the authorized branch/root in repository Settings > Pages, if supported by the account/visibility. Keep the repository private until public disclosure is approved. Verify the generated Pages URL in a signed-out browser before distributing it. Pages is static hosting and cannot execute `local_app.py`; Excel ingestion remains a local feature. The pilot feedback button downloads a text file, not a remote submission. Invite evaluators to send their genuine feedback voluntarily to the project contact. No public deployment or external evaluation has occurred as part of preparing this package.
