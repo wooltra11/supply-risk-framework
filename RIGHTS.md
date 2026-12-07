@@ -1,3 +1,27 @@
-# Rights and publication gate
+# Rights and project provenance
 
-This distribution is prepared for rights-holder review. It does not grant a license, and no author or copyright owner is asserted here. Prior operational methods, employer materials, and newly generated code may involve different rights. Confirm ownership, employer authorization, confidentiality and license selection before uploading to a public repository. Do not upload internal versions, source workbooks, private reconciliation reports, or company-derived adapters. Do not claim external adoption, historical software deployment, sole authorship, or savings without evidence. The implementation was developed with AI assistance in December 2026.
+## Project information
+
+- Project: Supply Risk Framework
+- Version: 1.1
+- Maintainer: Hwan Kim
+- Software implementation: December 2026
+- License: MIT License (see LICENSE)
+
+## Development background
+
+This independent project draws on professional experience in automotive OE supply chain risk management. The software implementation was developed with AI assistance.
+
+## Data confidentiality
+
+The distributed package uses synthetic datasets and standardized input templates. Company-specific operational data, customer information, proprietary identifiers, internal workbooks, and private validation records are excluded.
+
+## Licensing
+
+The MIT License applies to the rights held by the licensor. No rights to third-party or employer-owned materials are granted.
+
+## Intended use
+
+The software is intended for methodology dissemination, professional evaluation, and supply chain risk screening.
+
+It is a decision-support prototype, not a production-certified system. Historical deployment, external adoption, and realized savings are not claimed without supporting evidence.
